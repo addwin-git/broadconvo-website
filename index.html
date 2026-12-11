@@ -632,6 +632,9 @@ footer a{color:#C9D6F2}
       const id = clipId(lang, s);
       if (clips.has(id)) { audio = new Audio(`assets/voice/${id}.mp3`); audio.play().catch(() => {}); return; }
     }
+    // Cantonese never falls back to the browser's voice: it sounds robotic and is often a different
+    // speaker. Silence is better; every scripted line has a clip.
+    if (lang === 'zh' && clips) return;
     if (!('speechSynthesis' in window)) return;
     try {
       const v = speechSynthesis.getVoices().find(v => L().voiceLang.some(p => v.lang.replace('_', '-').startsWith(p)));
