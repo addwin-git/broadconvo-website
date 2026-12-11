@@ -1,7 +1,7 @@
 {
  "voices": {
   "en": "en-US-Chirp3-HD-Kore",
-  "zh": "yue-HK-Chirp3-HD-Aoede"
+  "zh": "Qwen3 Rocky (qwen3-tts-flash, Alibaba Model Studio)"
  },
  "made": "2026-12-11",
  "source": "tools/voice-lines.js",
