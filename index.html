@@ -469,6 +469,7 @@ footer a{color:#C9D6F2}
 {
   // In-browser preview of BroadConvo's assistant. Sample businesses and facts only; nothing leaves the page
   // except speech, which goes through the browser's own speech service when the visitor uses the mic.
+  // The assistant's voice is pre-recorded clips served with the page (see speak() below).
   const BIZ = [
     { av: 'B',
       en: { name: 'Bloom & Stem Florists', kind: 'Florist', owner: 'Mia', topics: 'prices, delivery and orders', noun: 'order',
@@ -547,6 +548,11 @@ footer a{color:#C9D6F2}
       cardAsk: 'Needs you', askPh: 'Answer once. The assistant will remember.', send: 'Send', learned: 'Learned. Next time the assistant answers this itself.',
       sumT: b => `Call summary, sent to ${b.owner}`, sumL: (d, a, k, u, b) => `${d} on the call · ${a} answered · ${k} ${b.noun}${k === 1 ? '' : 's'} pencilled · ${u} for you`,
       saved: (b, x) => `Time saved for ${b.owner}: about ${x} min`, micErr: "The microphone isn't available here, so please type instead.", again: 'Call again',
+      bookSay: b => `I can pencil that in for you. ${b.owner} will confirm by message shortly. May I have your name?`,
+      bookedSay: (b, w) => `Thank you. Your ${b.noun} is pencilled in for ${w}. You'll get a message as soon as ${b.owner} confirms.`,
+      bookedSayAny: b => `Thank you. Your ${b.noun} is pencilled in. You'll get a message as soon as ${b.owner} confirms.`,
+      relaySay: b => `Thanks for waiting. ${b.owner} has just replied, and the answer is on your screen now.`,
+      fromYouSay: b => `${b.owner} told me the answer to that one. It's on your screen now.`,
       voiceLang: ['en-GB', 'en-US', 'en'], srLang: 'en-GB',
     },
     zh: {
@@ -567,6 +573,11 @@ footer a{color:#C9D6F2}
       cardAsk: '需要您回覆', askPh: '回答一次，助理便會記住。', send: '發送', learned: '已記住。下次助理會自行回答。',
       sumT: b => `通話摘要已發送給${b.owner}`, sumL: (d, a, k, u, b) => `通話 ${d} · 解答 ${a} 個問題 · 暫定 ${k} 個${b.noun} · ${u} 項待您處理`,
       saved: (b, x) => `為${b.owner}節省約 ${x} 分鐘`, micErr: '此處無法使用咪高峰，請改為輸入文字。', again: '再打一次',
+      bookSay: b => `我可以先為您暫定，${b.owner}確認後會即時以訊息通知您。請問怎樣稱呼您？`,
+      bookedSay: (b, w) => `多謝您。已為您暫定${w}的${b.noun}，${b.owner}確認後會發訊息通知您。`,
+      bookedSayAny: b => `多謝您。已為您暫定${b.noun}，${b.owner}確認後會發訊息通知您。`,
+      relaySay: b => `多謝您耐心等候。${b.owner}剛剛已經回覆，答案已顯示在畫面上。`,
+      fromYouSay: b => `${b.owner}之前已告訴我這個答案，現已顯示在畫面上。`,
       voiceLang: ['zh-HK', 'yue-HK', 'yue'], srLang: 'yue-Hant-HK',
     },
   };
@@ -607,18 +618,31 @@ footer a{color:#C9D6F2}
     m.append(document.createTextNode(text)); $('log').append(m); $('log').scrollTop = 1e6; return m;
   }
   function note(text) { $('notesEmpty').hidden = true; $('notes').append(el('li', null, text)); }
-  function speak(text) {
-    if (!sound || !('speechSynthesis' in window)) return;
+  // Recorded voice clips (assets/voice/<id>.mp3), made ahead of time with a cloud voice. A clip's id is a
+  // hash of the language and the exact words, so the page never needs a voice API key. Lines without a
+  // clip (rare: free-typed text) fall back to the browser's own voice.
+  const clipId = (lg, s) => { let h = 0x811c9dc5; for (const c of lg + '|' + s) { h ^= c.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0'); };
+  let clips = null, audio = null;
+  fetch('assets/voice/manifest.json').then(r => r.ok ? r.json() : null).then(j => { if (j && j.ids) clips = new Set(j.ids); }).catch(() => {});
+  function hush() { try { speechSynthesis.cancel(); } catch (_) {} if (audio) { try { audio.pause(); } catch (_) {} audio = null; } }
+  function speak(text, alts) {
+    if (!sound) return;
+    hush();
+    if (clips) for (const s of [text].concat(alts || [])) {
+      const id = clipId(lang, s);
+      if (clips.has(id)) { audio = new Audio(`assets/voice/${id}.mp3`); audio.play().catch(() => {}); return; }
+    }
+    if (!('speechSynthesis' in window)) return;
     try {
       const v = speechSynthesis.getVoices().find(v => L().voiceLang.some(p => v.lang.replace('_', '-').startsWith(p)));
       if (!v && lang === 'zh') return;
       const u = new SpeechSynthesisUtterance(text); if (v) u.voice = v; u.lang = v ? v.lang : L().voiceLang[0]; u.rate = 1.02;
-      speechSynthesis.cancel(); speechSynthesis.speak(u);
+      speechSynthesis.speak(u);
     } catch (_) {}
   }
-  function reply(text, after) {
+  function reply(text, after, alts) {
     const typing = add('ai', '…');
-    setTimeout(() => { typing.lastChild.textContent = text; speak(text); if (after) after(); }, 650);
+    setTimeout(() => { typing.lastChild.textContent = text; speak(text, alts); if (after) after(); }, 650);
   }
   const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
   function startCall() {
@@ -656,16 +680,16 @@ footer a{color:#C9D6F2}
     if (st.waitName) {
       const n = q.replace(/^(my name is|i'm|i am|it's|this is|我叫|我姓|我係|我是)\s*/i, '').replace(/[。.!！]+$/, '').slice(0, 40) || q;
       const w = st.waitName; st.waitName = null; st.booked++;
-      reply(L().booked(b, w, n)); note(L().nBooked(b, w, n)); bookingCard(w, n); return;
+      reply(L().booked(b, w, n), null, [L().bookedSay(b, w), L().bookedSayAny(b)]); note(L().nBooked(b, w, n)); bookingCard(w, n); return;
     }
     const isBook = zh ? /(預約|訂座|訂枱|訂位|想訂|訂花|落單|book)/i.test(q) : /\b(book|booking|reserve|reservation|appointment|table for|order)\b/i.test(q);
-    if (isBook) { const w = when(q); st.waitName = w; reply(L().book(b, w)); return; }
+    if (isBook) { const w = when(q); st.waitName = w; reply(L().book(b, w), null, [L().bookSay(b)]); return; }
     let best = null, score = 0;
     b.facts.forEach(f => { const s = f[1].reduce((n, k) => n + (low.includes(k.toLowerCase()) ? 1 : 0), 0); if (s > score) { score = s; best = f; } });
     if (best) { st.answered++; reply(best[2]); note(L().nAnswered(best[0])); return; }
     const key = `${bi}:${lang}`, qt = tokens(q, zh);
     const hit = (learned[key] || []).map(f => [f, f.k.filter(k => qt.includes(k)).length]).sort((a, c) => c[1] - a[1])[0];
-    if (hit && hit[1] >= Math.min(2, hit[0].k.length)) { st.answered++; reply(hit[0].a); note(L().nFromYou(q)); return; }
+    if (hit && hit[1] >= Math.min(2, hit[0].k.length)) { st.answered++; reply(hit[0].a, null, [L().fromYouSay(b)]); note(L().nFromYou(q)); return; }
     st.asked++; reply(L().unknown(b)); note(L().nAsked(q)); askCard(q, qt);
   }
   function bookingCard(w, n) {
@@ -683,13 +707,13 @@ footer a{color:#C9D6F2}
       e.preventDefault(); const a = i.value.trim().slice(0, 300); if (!a) return;
       const key = `${bi}:${lang}`; (learned[key] = learned[key] || []).push({ q, k: qt, a });
       f.replaceWith(el('p', null, L().learned)); note(L().nLearned);
-      if (st) { st.answered++; reply(L().relay(B(), a)); }
+      if (st) { st.answered++; reply(L().relay(B(), a), null, [L().relaySay(B())]); }
     });
     $('cards').prepend(c); i.focus({ preventScroll: true });
   }
   function endCall(silent) {
     clearInterval(timer); timer = null;
-    try { speechSynthesis.cancel(); } catch (_) {}
+    hush();
     try { rec && rec.abort(); } catch (_) {}
     if (!st) return;
     const s = st; st = null;
@@ -707,7 +731,7 @@ footer a{color:#C9D6F2}
   $('call').addEventListener('click', startCall);
   $('hang').addEventListener('click', () => endCall(false));
   $('say').addEventListener('submit', e => { e.preventDefault(); const v = $('q').value; $('q').value = ''; ask(v); });
-  $('snd').addEventListener('click', () => { sound = !sound; $('snd').setAttribute('aria-pressed', String(sound)); $('snd').classList.toggle('on', sound); if (!sound) try { speechSynthesis.cancel(); } catch (_) {} });
+  $('snd').addEventListener('click', () => { sound = !sound; $('snd').setAttribute('aria-pressed', String(sound)); $('snd').classList.toggle('on', sound); if (!sound) hush(); });
   $('snd').classList.add('on');
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (SR) {

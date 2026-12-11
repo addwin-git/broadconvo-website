@@ -1,0 +1,452 @@
+[
+ {
+  "id": "11306b28",
+  "lang": "en",
+  "text": "Hello, you've reached Bloom & Stem Florists. I'm Mia's assistant. Mia is with a client right now, but I can help with prices, delivery and orders. How can I help?"
+ },
+ {
+  "id": "ad4ed8f8",
+  "lang": "en",
+  "text": "Yes, we deliver every day. Order before 2 pm and it arrives the same day; delivery is $12 anywhere in the city."
+ },
+ {
+  "id": "3d95baac",
+  "lang": "en",
+  "text": "Twenty red roses are $90 and a dozen is $60. Bouquets start from $45."
+ },
+ {
+  "id": "022b8608",
+  "lang": "en",
+  "text": "We're open 9 am to 7 pm, Monday to Saturday, and 10 am to 4 pm on Sundays."
+ },
+ {
+  "id": "6c0c3172",
+  "lang": "en",
+  "text": "We take all major cards, Apple Pay and Google Pay."
+ },
+ {
+  "id": "919bf751",
+  "lang": "en",
+  "text": "A handwritten card is free with every order. Just tell me what you'd like it to say."
+ },
+ {
+  "id": "a1f51043",
+  "lang": "en",
+  "text": "Good question. I don't have that answer yet, so I've just asked Mia. Stay on the line a moment, or hang up and I'll message you the answer."
+ },
+ {
+  "id": "c354e5ec",
+  "lang": "en",
+  "text": "I can pencil in your order for the next available time. Mia will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "04f055ed",
+  "lang": "en",
+  "text": "Thank you. Your order is pencilled in for the next available time. You'll get a message as soon as Mia confirms."
+ },
+ {
+  "id": "3d208cba",
+  "lang": "en",
+  "text": "I can pencil in your order for Saturday at 3 pm. Mia will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "6f78cdc1",
+  "lang": "en",
+  "text": "Thank you. Your order is pencilled in for Saturday at 3 pm. You'll get a message as soon as Mia confirms."
+ },
+ {
+  "id": "6b44ea51",
+  "lang": "en",
+  "text": "I can pencil that in for you. Mia will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "d5880970",
+  "lang": "en",
+  "text": "Thank you. Your order is pencilled in. You'll get a message as soon as Mia confirms."
+ },
+ {
+  "id": "c48ed6c5",
+  "lang": "en",
+  "text": "Thanks for waiting. Mia has just replied, and the answer is on your screen now."
+ },
+ {
+  "id": "ead5fa60",
+  "lang": "en",
+  "text": "Mia told me the answer to that one. It's on your screen now."
+ },
+ {
+  "id": "0fc24e32",
+  "lang": "en",
+  "text": "Hello, you've reached Harbourview Dental. I'm Dr Lee's assistant. Dr Lee is with a client right now, but I can help with appointments, prices and opening hours. How can I help?"
+ },
+ {
+  "id": "14946375",
+  "lang": "en",
+  "text": "I'm sorry to hear that. We keep emergency slots every day; if it's bad, come in this morning and we'll see you first."
+ },
+ {
+  "id": "932624f6",
+  "lang": "en",
+  "text": "A check-up with cleaning is $120 and takes about 40 minutes."
+ },
+ {
+  "id": "3b8a88e8",
+  "lang": "en",
+  "text": "We're open Monday to Friday 9 am to 7 pm, and Saturday 9 am to 1 pm. Closed on Sundays."
+ },
+ {
+  "id": "a67252b3",
+  "lang": "en",
+  "text": "We give you an itemised receipt for any insurance claim, and we accept most major health plans."
+ },
+ {
+  "id": "521ccba4",
+  "lang": "en",
+  "text": "We're on the 12th floor of Harbour Centre, two minutes from the station."
+ },
+ {
+  "id": "64489a32",
+  "lang": "en",
+  "text": "Good question. I don't have that answer yet, so I've just asked Dr Lee. Stay on the line a moment, or hang up and I'll message you the answer."
+ },
+ {
+  "id": "c53a9f46",
+  "lang": "en",
+  "text": "I can pencil in your appointment for the next available time. Dr Lee will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "cea8c55f",
+  "lang": "en",
+  "text": "Thank you. Your appointment is pencilled in for the next available time. You'll get a message as soon as Dr Lee confirms."
+ },
+ {
+  "id": "5a0b1746",
+  "lang": "en",
+  "text": "I can pencil in your appointment for Monday at 10 am. Dr Lee will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "b53289a3",
+  "lang": "en",
+  "text": "Thank you. Your appointment is pencilled in for Monday at 10 am. You'll get a message as soon as Dr Lee confirms."
+ },
+ {
+  "id": "5b463e12",
+  "lang": "en",
+  "text": "I can pencil that in for you. Dr Lee will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "054cfd7c",
+  "lang": "en",
+  "text": "Thank you. Your appointment is pencilled in. You'll get a message as soon as Dr Lee confirms."
+ },
+ {
+  "id": "31418ca2",
+  "lang": "en",
+  "text": "Thanks for waiting. Dr Lee has just replied, and the answer is on your screen now."
+ },
+ {
+  "id": "6810b247",
+  "lang": "en",
+  "text": "Dr Lee told me the answer to that one. It's on your screen now."
+ },
+ {
+  "id": "229fc6fe",
+  "lang": "en",
+  "text": "Hello, you've reached Lumen Kitchen. I'm Tom's assistant. Tom is with a client right now, but I can help with tables, the menu and opening hours. How can I help?"
+ },
+ {
+  "id": "d74b5b50",
+  "lang": "en",
+  "text": "Yes, about a third of the menu is vegetarian, and we can adapt most dishes for allergies."
+ },
+ {
+  "id": "4cac279f",
+  "lang": "en",
+  "text": "Our private room seats up to 12, with a set menu from $55 per person."
+ },
+ {
+  "id": "928147e3",
+  "lang": "en",
+  "text": "Lunch is 11:30 am to 3 pm and dinner 6 pm to 10 pm, every day. Last orders at 9:30 pm."
+ },
+ {
+  "id": "5c308a10",
+  "lang": "en",
+  "text": "You're welcome to bring your own wine; corkage is $15 a bottle."
+ },
+ {
+  "id": "a56a9796",
+  "lang": "en",
+  "text": "There's a car park next door, with two hours free when you dine with us."
+ },
+ {
+  "id": "95cfa296",
+  "lang": "en",
+  "text": "Good question. I don't have that answer yet, so I've just asked Tom. Stay on the line a moment, or hang up and I'll message you the answer."
+ },
+ {
+  "id": "9e7cad6b",
+  "lang": "en",
+  "text": "I can pencil in your table for the next available time. Tom will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "40f91908",
+  "lang": "en",
+  "text": "Thank you. Your table is pencilled in for the next available time. You'll get a message as soon as Tom confirms."
+ },
+ {
+  "id": "9217b664",
+  "lang": "en",
+  "text": "I can pencil in your table for Friday at 7 pm for 6. Tom will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "238fdb57",
+  "lang": "en",
+  "text": "Thank you. Your table is pencilled in for Friday at 7 pm for 6. You'll get a message as soon as Tom confirms."
+ },
+ {
+  "id": "b6555276",
+  "lang": "en",
+  "text": "I can pencil that in for you. Tom will confirm by message shortly. May I have your name?"
+ },
+ {
+  "id": "f0fc7621",
+  "lang": "en",
+  "text": "Thank you. Your table is pencilled in. You'll get a message as soon as Tom confirms."
+ },
+ {
+  "id": "31cbbb6c",
+  "lang": "en",
+  "text": "Thanks for waiting. Tom has just replied, and the answer is on your screen now."
+ },
+ {
+  "id": "81cebffb",
+  "lang": "en",
+  "text": "Tom told me the answer to that one. It's on your screen now."
+ },
+ {
+  "id": "cf1cda43",
+  "lang": "zh",
+  "text": "您好，這裏是海港花店。我是陳小姐的助理，陳小姐正在接待客人，我可以協助您查詢價錢、送貨及訂花。請問有甚麼可以幫到您？"
+ },
+ {
+  "id": "9a76db63",
+  "lang": "zh",
+  "text": "有的，我們每天都送貨。下午 2 時前落單可即日送達，全港運費港幣 80 元。"
+ },
+ {
+  "id": "ec7892ba",
+  "lang": "zh",
+  "text": "20 枝紅玫瑰港幣 680 元，一打港幣 420 元，花束由港幣 350 元起。"
+ },
+ {
+  "id": "e99dbb66",
+  "lang": "zh",
+  "text": "我們星期一至六上午 9 時至晚上 7 時營業，星期日上午 10 時至下午 4 時。"
+ },
+ {
+  "id": "2e8c1cbc",
+  "lang": "zh",
+  "text": "我們接受信用卡、轉數快（FPS）、PayMe 及八達通。"
+ },
+ {
+  "id": "19ec7fcc",
+  "lang": "zh",
+  "text": "每張訂單均免費附送手寫心意卡，告訴我想寫甚麼便可以。"
+ },
+ {
+  "id": "0f421abf",
+  "lang": "zh",
+  "text": "這個問題我暫時未有答案，已即時轉告陳小姐。請稍候片刻，或掛線後我會以訊息回覆您。"
+ },
+ {
+  "id": "bbb2fa4d",
+  "lang": "zh",
+  "text": "我可以先為您暫定最早的空檔的訂單，陳小姐確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "9c1ca118",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定最早的空檔的訂單，陳小姐確認後會發訊息通知您。"
+ },
+ {
+  "id": "b8cc6a0b",
+  "lang": "zh",
+  "text": "我可以先為您暫定星期六下午 3 時的訂單，陳小姐確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "6c9c8832",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定星期六下午 3 時的訂單，陳小姐確認後會發訊息通知您。"
+ },
+ {
+  "id": "2c06ce9a",
+  "lang": "zh",
+  "text": "我可以先為您暫定，陳小姐確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "da7802db",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定訂單，陳小姐確認後會發訊息通知您。"
+ },
+ {
+  "id": "2a2a8442",
+  "lang": "zh",
+  "text": "多謝您耐心等候。陳小姐剛剛已經回覆，答案已顯示在畫面上。"
+ },
+ {
+  "id": "00b70e8c",
+  "lang": "zh",
+  "text": "陳小姐之前已告訴我這個答案，現已顯示在畫面上。"
+ },
+ {
+  "id": "1b04ae6b",
+  "lang": "zh",
+  "text": "您好，這裏是港景牙科診所。我是李醫生的助理，李醫生正在接待客人，我可以協助您查詢預約、收費及應診時間。請問有甚麼可以幫到您？"
+ },
+ {
+  "id": "7b2c59f6",
+  "lang": "zh",
+  "text": "很抱歉您不舒服。我們每天都預留緊急時段，如果痛得厲害，今天上午便可以過來，我們會優先處理。"
+ },
+ {
+  "id": "14e989e1",
+  "lang": "zh",
+  "text": "檢查連洗牙收費港幣 800 元，約需 40 分鐘。"
+ },
+ {
+  "id": "622e953e",
+  "lang": "zh",
+  "text": "診所星期一至五上午 9 時至晚上 7 時應診，星期六上午 9 時至下午 1 時，星期日休息。"
+ },
+ {
+  "id": "d2869ce0",
+  "lang": "zh",
+  "text": "我們接受長者醫療券，亦會提供詳細收據，方便您向保險公司索償。"
+ },
+ {
+  "id": "f1c2312b",
+  "lang": "zh",
+  "text": "診所位於海港中心 12 樓，距離港鐵站約兩分鐘路程。"
+ },
+ {
+  "id": "cef1c691",
+  "lang": "zh",
+  "text": "這個問題我暫時未有答案，已即時轉告李醫生。請稍候片刻，或掛線後我會以訊息回覆您。"
+ },
+ {
+  "id": "fb5817c3",
+  "lang": "zh",
+  "text": "我可以先為您暫定最早的空檔的預約，李醫生確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "488c2eba",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定最早的空檔的預約，李醫生確認後會發訊息通知您。"
+ },
+ {
+  "id": "30c11f05",
+  "lang": "zh",
+  "text": "我可以先為您暫定星期一上午 10 時的預約，李醫生確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "698ef860",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定星期一上午 10 時的預約，李醫生確認後會發訊息通知您。"
+ },
+ {
+  "id": "99cd9d80",
+  "lang": "zh",
+  "text": "我可以先為您暫定，李醫生確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "52dd6c25",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定預約，李醫生確認後會發訊息通知您。"
+ },
+ {
+  "id": "4fdacd84",
+  "lang": "zh",
+  "text": "多謝您耐心等候。李醫生剛剛已經回覆，答案已顯示在畫面上。"
+ },
+ {
+  "id": "b98b5aba",
+  "lang": "zh",
+  "text": "李醫生之前已告訴我這個答案，現已顯示在畫面上。"
+ },
+ {
+  "id": "4587d3c0",
+  "lang": "zh",
+  "text": "您好，這裏是金龍小廚。我是何先生的助理，何先生正在接待客人，我可以協助您查詢訂座、菜式及營業時間。請問有甚麼可以幫到您？"
+ },
+ {
+  "id": "4702891a",
+  "lang": "zh",
+  "text": "有的，約三分之一菜式是素食，大部分菜式亦可按食物敏感調整。"
+ },
+ {
+  "id": "bdb6d4b8",
+  "lang": "zh",
+  "text": "我們的貴賓房可容納 12 位，套餐每位港幣 380 元起。"
+ },
+ {
+  "id": "b395c87f",
+  "lang": "zh",
+  "text": "我們每天午市上午 11 時 30 分至下午 3 時，晚市下午 6 時至晚上 10 時，最後點菜時間為晚上 9 時 30 分。"
+ },
+ {
+  "id": "994b3c88",
+  "lang": "zh",
+  "text": "歡迎自攜酒水，開瓶費每支港幣 100 元。"
+ },
+ {
+  "id": "4fda3d74",
+  "lang": "zh",
+  "text": "隔鄰設有停車場，堂食可享兩小時免費泊車。"
+ },
+ {
+  "id": "858cf9bf",
+  "lang": "zh",
+  "text": "這個問題我暫時未有答案，已即時轉告何先生。請稍候片刻，或掛線後我會以訊息回覆您。"
+ },
+ {
+  "id": "d0240480",
+  "lang": "zh",
+  "text": "我可以先為您暫定最早的空檔的訂座，何先生確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "cac7dad9",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定最早的空檔的訂座，何先生確認後會發訊息通知您。"
+ },
+ {
+  "id": "7ad890f7",
+  "lang": "zh",
+  "text": "我可以先為您暫定星期五晚上 7 時，6 位的訂座，何先生確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "62dcfece",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定星期五晚上 7 時，6 位的訂座，何先生確認後會發訊息通知您。"
+ },
+ {
+  "id": "5174e82a",
+  "lang": "zh",
+  "text": "我可以先為您暫定，何先生確認後會即時以訊息通知您。請問怎樣稱呼您？"
+ },
+ {
+  "id": "5df1531e",
+  "lang": "zh",
+  "text": "多謝您。已為您暫定訂座，何先生確認後會發訊息通知您。"
+ },
+ {
+  "id": "485daab6",
+  "lang": "zh",
+  "text": "多謝您耐心等候。何先生剛剛已經回覆，答案已顯示在畫面上。"
+ },
+ {
+  "id": "e3065f94",
+  "lang": "zh",
+  "text": "何先生之前已告訴我這個答案，現已顯示在畫面上。"
+ }
+]
