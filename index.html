@@ -240,7 +240,8 @@ footer a{color:#c9d5ef}
     <a class="brand" href="#top" aria-label="BroadConvo home"><img src="assets/mark.svg" alt=""><span><b>Broad</b><span>Convo</span></span></a>
     <nav class="nav" aria-label="Main">
       <a href="#how" data-zh="運作方式">How it works</a>
-      <a href="#mobile" data-zh="手機版">Mobile</a>
+      <a href="#devices" data-zh="裝置">Devices</a>
+      <a href="#about" data-zh="關於我們">About</a>
       <a href="#next" data-zh="即將推出">Coming next</a>
       <a href="#faq" data-zh="常見問題">FAQ</a>
     </nav>
@@ -351,6 +352,37 @@ footer a{color:#c9d5ef}
     <div class="it" style="color:var(--mute)"><span data-zh="由香港 Addwin Corporation Limited 營運，全天候監察">Run by Addwin Corporation Limited, Hong Kong · monitored around the clock</span></div>
   </div>
 </div>
+
+<style>
+.devices{padding:clamp(48px,7vw,96px) 0 0;background:linear-gradient(180deg,#fff 0%,#F4F7FD 100%);overflow:hidden}
+.devices .head{max-width:46em}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto auto;gap:22px 18px;margin-top:36px;align-items:start}
+.pgrid figure{margin:0}
+.pgrid img{display:block;width:100%;height:auto;object-fit:cover;border-radius:18px;box-shadow:0 24px 60px -28px rgba(11,31,68,.45)}
+.pgrid .p1{grid-row:span 2}.pgrid .p1 img{aspect-ratio:1.02;object-position:40% 50%}.pgrid .p2 img,.pgrid .p3 img{aspect-ratio:16/10}
+.pgrid figcaption{margin-top:10px;font-size:15px;color:var(--mute)}
+.pcredit{font-size:12.5px;color:var(--mute);margin:14px 0 0;padding-bottom:clamp(48px,7vw,90px)}
+@media(max-width:820px){.pgrid{grid-template-columns:1fr}.pgrid .p1{grid-row:auto}}
+
+.dnotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:22px 0 clamp(48px,7vw,90px)}
+.dnotes div{border-top:2px solid var(--line);padding-top:12px;font-size:15.5px;color:var(--mute)}
+.dnotes b{display:block;color:var(--navy);margin-bottom:3px}
+@media(max-width:820px){.dnotes{grid-template-columns:1fr}}
+</style>
+<section class="devices" id="devices">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow" data-zh="一個號碼，三種裝置">One number, three ways to answer</div>
+      <h2 style="margin-top:14px" data-zh="桌面電話、電腦、手機，都是同一條公司線。">Desk phone, computer or the phone in your hand. Same business line.</h2>
+    </div>
+    <div class="pgrid">
+      <figure class="p1"><img class="limg2" data-src="photo-desk.webp" src="assets/en/photo-desk.webp" alt="A desk with a laptop showing Live Ops, a monitor showing the live coach, a tablet and a phone, all running BroadConvo"><figcaption data-zh="電腦：通話期間同時看到文字記錄、提示及客戶資料。">Computer: the transcript, suggestions and customer details on screen during the call.</figcaption></figure>
+      <figure class="p2"><img class="limg2" data-src="photo-hand.webp" src="assets/en/photo-hand.webp" alt="Hands holding a phone on a BroadConvo call with live coaching suggestions"><figcaption data-zh="手機：外出也用公司號碼接聽，提示一樣跟著你。">Mobile: answer as the business when you're out, with the coach still beside you.</figcaption></figure>
+      <figure class="p3"><img src="assets/photo-deskphone.webp" alt="An IP desk phone on an office desk"><figcaption data-zh="桌面電話：支援標準 SIP 桌面電話，例如 Yealink。">Desk phone: works with standard SIP desk phones such as Yealink.</figcaption></figure>
+    </div>
+    <p class="pcredit" data-zh="相片來自 Unsplash；螢幕畫面為 BroadConvo 實際軟件，示範資料。">Photos from Unsplash. Screens are the real BroadConvo software with sample data.</p>
+  </div>
+</section>
 
 <section class="sec how" id="how">
   <div class="wrap">
@@ -473,6 +505,32 @@ footer a{color:#c9d5ef}
   </div>
 </section>
 
+<style>
+.about{border-top:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.about .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.about .facts div{background:var(--soft);border-radius:14px;padding:16px}
+.about .facts strong{display:block;font-size:30px;line-height:1;font-weight:800}
+.about .facts span{font-size:14px;color:var(--mute)}
+@media(max-width:920px){.about .wrap{grid-template-columns:1fr}.about .facts{grid-template-columns:1fr}}
+</style>
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" data-zh="關於我們">Who's behind BroadConvo</div>
+      <h2 style="margin-top:14px" data-zh="由做過客戶服務中心的人打造。">Built by people who've run contact centres.</h2>
+    </div>
+    <div>
+      <p class="lead2" style="margin-top:0" data-zh="BroadConvo 由香港的 Addwin Corporation Limited 開發及營運。創辦人 Mark Yuan 在客戶服務中心及電訊業工作超過 30 年，他自己公司的電話線每天都在用 BroadConvo。">BroadConvo is built and run by Addwin Corporation Limited in Hong Kong. Our founder, Mark Yuan, has spent more than 30 years in contact centres and telecoms, and his own business line runs on BroadConvo every day.</p>
+      <div class="facts">
+        <div><strong>30+</strong><span data-zh="年客戶服務中心及電訊經驗">years in contact centres and telecoms</span></div>
+        <div><strong>3</strong><span data-zh="個通話伺服器地點：東京、香港、新加坡">call server locations: Tokyo, Hong Kong, Singapore</span></div>
+        <div><strong>24/7</strong><span data-zh="營運中心監察">monitoring by our operations centre</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec faq" id="faq">
   <div class="wrap">
     <div>
@@ -482,6 +540,7 @@ footer a{color:#c9d5ef}
     <div>
       <details open><summary data-zh="AI 會代我接聽電話嗎？">Will AI answer my calls?</summary><p data-zh="暫時不會。現時由您或同事接聽，BroadConvo 負責文字記錄及提示。代為應答的功能仍在開發中，上面的示範讓您預先看看將來的樣子。">Not yet. Today you or a colleague answers, and BroadConvo writes the call down and suggests what to say. Answering for you is still in development; the preview above shows how it will work.</p></details>
       <details><summary data-zh="支援哪些語言？">Which languages does it understand?</summary><p data-zh="現時支援廣東話及英文的即時文字記錄。">Cantonese and English, for the live transcript, today.</p></details>
+      <details><summary data-zh="需要買新電話嗎？">Do I need to buy new phones?</summary><p data-zh="不需要。可以用手機應用程式或電腦接聽，也可以繼續用標準 SIP 桌面電話，例如 Yealink。">No. Answer on the mobile app or a computer, or keep using a standard SIP desk phone such as Yealink.</p></details>
       <details><summary data-zh="收費如何？">What does it cost?</summary><p data-zh="電話號碼及通話費用按成本收取，不另加價。軟件收費視乎有多少位同事接聽電話，請告訴我們您的團隊人數，我們會報價。">Phone numbers and calls are charged at cost, with no markup. For the software, tell us how many people take calls and we'll send you a price.</p></details>
       <details><summary data-zh="可以保留現有的公司號碼嗎？">Can I keep my business number?</summary><p data-zh="請告訴我們您現時的電話供應商及號碼，我們會查清楚能否轉過來，再回覆您。">Tell us your current provider and number, and we'll check whether it can move over before you commit.</p></details>
       <details><summary data-zh="通話錄音存放在哪裏？">Where are call recordings kept?</summary><p data-zh="如您啟用錄音，錄音會存放在 Microsoft Azure 雲端儲存。">If you turn recording on, recordings are stored in Microsoft Azure cloud storage.</p></details>
@@ -867,6 +926,7 @@ footer a{color:#c9d5ef}
     els.forEach(e => { e.textContent = zh ? e.dataset.zh : e.dataset.en; });
     for (const id in PH) document.getElementById(id).placeholder = PH[id][zh ? 1 : 0];
     media.forEach(m => { m.src = m.getAttribute('src').replace(/\/(en|zh)\//, `/${lang()}/`); });
+    document.querySelectorAll('img.limg2').forEach(m => { m.src = `assets/${lang()}/${m.dataset.src}`; });
     vid.poster = `assets/${lang()}/live-coach-poster.webp`;
     const cur = vid.getAttribute('src'), want = `assets/${lang()}/live-coach.mp4`;
     if (cur !== want) vid.src = want;
