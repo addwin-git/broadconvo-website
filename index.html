@@ -20,8 +20,9 @@
 @font-face{font-family:PJS;font-weight:800;font-display:swap;src:url(assets/pjs-800.woff2) format("woff2")}
 :root{color-scheme:light;--navy:#0B1F44;--blue:#2F6BFF;--amber:#FFB020;--bg:#fff;--soft:#F4F7FD;--ink:#0B1F44;--mute:#52607E;--line:#E1E7F2}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 PJS,"PingFang HK","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,video,svg{max-width:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 PJS,"PingFang HK","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
 h1,h2,h3{margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.2vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.035em}
@@ -573,6 +574,21 @@ footer a{color:#c9d5ef}
   </div>
 </footer>
 
+<style>
+@media(max-width:600px){
+body{font-size:17.5px}
+.lead2,.hero .lead2{font-size:18px}
+.eyebrow{font-size:13px;letter-spacing:.08em}
+.strip .wrap{font-size:15.5px}
+.step p,.feat div,.ncard p,details p,.pgrid figcaption,.phones figcaption{font-size:16.5px}
+.small,.cap,.pcredit,.fine{font-size:14px}
+.tabs button{font-size:15px}
+.quote{font-size:20px}
+.line,.sug p,.agents{font-size:16px}
+.top .wrap{height:64px}.brand{font-size:20px}
+.nav{display:none}
+}
+</style>
 <script>
 {
   // In-browser preview of BroadConvo's assistant. Sample businesses and facts only; nothing leaves the page
